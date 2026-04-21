@@ -1,13 +1,16 @@
 <footer class="footer">
-
     <div class="footer-container">
 
-        <!-- COLUMN 1 -->
+        <!-- LEFT -->
         <div class="footer-col">
-            <h3 class="logo">ADDINA</h3>
+            <div class="footer-logo">
+    <img src="{{ asset('assets/images/logo-icon.png') }}" alt="logo">
+    <h3>ADDINA</h3>
+</div>
+
             <p>
                 It helps designers plan out where the content will sit,
-                the content to be written.
+                the content to be written and approved.
             </p>
 
             <div class="socials">
@@ -18,19 +21,19 @@
             </div>
         </div>
 
-        <!-- COLUMN 2 -->
+        <!-- SERVICES -->
         <div class="footer-col">
             <h4>Services</h4>
             <ul>
                 <li>Log In</li>
                 <li>Wishlist</li>
                 <li>Return Policy</li>
-                <li>Privacy Policy</li>
+                <li>Privacy policy</li>
                 <li>Shopping FAQs</li>
             </ul>
         </div>
 
-        <!-- COLUMN 3 -->
+        <!-- COMPANY -->
         <div class="footer-col">
             <h4>Company</h4>
             <ul>
@@ -42,14 +45,22 @@
             </ul>
         </div>
 
-        <!-- COLUMN 4 -->
-        <div class="footer-col">
+        <!-- CONTACT -->
+        <div class="footer-col contact">
             <h4>Contact</h4>
-            <p>4517 Washington Ave, Manchester, Kentucky 39495</p>
 
-            <p><strong>711-2880 Nulla St.</strong></p>
+            <p>4517 Washington Ave.<br>Manchester, Kentucky 39495</p>
 
-            <p>+964 742 44 763</p>
+            <div class="contact-item">
+                <span class="icon">📍</span>
+                <p>711-2880 Nulla St.</p>
+            </div>
+
+            <div class="contact-item">
+                <span class="icon">📞</span>
+                <p>+964 742 44 763</p>
+            </div>
+
             <small>Mon - Sat: 9 AM - 5 PM</small>
         </div>
 
@@ -60,12 +71,21 @@
         <p>© All Copyright 2024 by Addina</p>
 
         <div class="payments">
-            <span>Payoneer</span>
-            <span>Mastercard</span>
-            <span>PayPal</span>
+
+    <!-- Payoneer -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Payoneer_logo.svg" alt="Payoneer">
+
+    <!-- Mastercard -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+
+    <!-- PayPal -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+
+</div>
+
+        <div class="links">
+            <span>Terms & Condition</span> |
+            <span>Privacy Policy</span>
         </div>
-
-        <p>Terms & Condition | Privacy Policy</p>
     </div>
-
 </footer>

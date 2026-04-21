@@ -1,11 +1,16 @@
-<div class="hot-deal">
+<section class="deal-section">
 
     <!-- LEFT BOX -->
     <div class="deal-left">
-        <div class="deal-card">
-            <span class="tag">HOT DEAL FURNITURE</span>
-            <h2>Live Furniture <br> Your Love</h2>
-            <button class="btn-white">BUY NOW ></button>
+        <div class="deal-box">
+            <span>HOT DEAL FURNITURE</span>
+
+            <h2>
+                Live Furniture <br>
+                Your Love
+            </h2>
+
+            <a href="#" class="deal-btn">BUY NOW ></a>
         </div>
     </div>
 
@@ -13,17 +18,17 @@
     <div class="deal-right">
         <img src="{{ asset('assets/images/sofa.jpg') }}" alt="sofa">
 
-        <!-- DOTS -->
-        <span class="dot" style="top: 30%; left: 40%;"></span>
-        <span class="dot" style="top: 20%; left: 70%;"></span>
-        <span class="dot" style="top: 70%; left: 60%;"></span>
-
-        <!-- POPUP CARD -->
-        <div class="popup">
+        <!-- FLOAT CARD -->
+        <div class="deal-card">
             <h4>Dining Table</h4>
-            <div class="stars">⭐⭐⭐⭐☆</div>
+            <div class="stars">★★★★★</div>
             <p>USD 190.00</p>
         </div>
+
+        <!-- DOTS -->
+        <span class="dot dot1"></span>
+        <span class="dot dot2"></span>
+        <span class="dot dot3"></span>
     </div>
 
-</div>
+</section>

@@ -108,6 +108,49 @@
             slideRight();
         }, 4000);
 
+        const grid = document.querySelector('.tp-grid');
+const leftBtn = document.querySelector('.tp-arrow.left');
+const rightBtn = document.querySelector('.tp-arrow.right');
+
+rightBtn.onclick = () => {
+    grid.scrollBy({ left: 250, behavior: 'smooth' });
+};
+
+leftBtn.onclick = () => {
+    grid.scrollBy({ left: -250, behavior: 'smooth' });
+};
+
+// 🔥 Set your target date (change this)
+    const targetDate = new Date("2026-05-01 00:00:00").getTime();
+
+    const timer = setInterval(() => {
+        const now = new Date().getTime();
+        const distance = targetDate - now;
+
+        // Time calculations
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+        const minutes = Math.floor((distance / (1000 * 60)) % 60);
+        const seconds = Math.floor((distance / 1000) % 60);
+
+        // Update UI
+        document.getElementById("days").innerText = days;
+        const format = (num) => num < 10 ? "0" + num : num;
+
+document.getElementById("days").innerText = format(days);
+document.getElementById("hours").innerText = format(hours);
+document.getElementById("minutes").innerText = format(minutes);
+document.getElementById("seconds").innerText = format(seconds);
+        document.getElementById("minutes").innerText = minutes;
+        document.getElementById("seconds").innerText = seconds;
+
+        // Stop when finished
+        if (distance < 0) {
+            clearInterval(timer);
+            document.querySelector(".timer").innerHTML = "EXPIRED";
+        }
+    }, 1000);
+
     </script>
 
 </body>

@@ -1,4 +1,4 @@
-<div class="products-section">
+<div id="products" class="products-section">
 
     <h2 class="section-title">Featured Product</h2>
 

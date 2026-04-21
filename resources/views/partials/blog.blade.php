@@ -1,4 +1,4 @@
-<section class="blog-section">
+<section id="blog" class="blog-section">
 
     <div class="blog-container">
 
